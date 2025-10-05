@@ -1,0 +1,25 @@
+#header {
+    display: grid;
+    grid-template-columns: 100px 100px;
+    justify-content: left;
+    font-size: 10px;
+    background-color: lightgray;
+    gap: 10px;
+    padding: 5px;
+    margin: 0;
+}
+
+#header div {
+    box-shadow: 2px 2px 5px black;
+    background-color: lightyellow;
+    color: black;
+    height: 100px;
+    display: flex;
+    border-radius: 50%;
+    width: 100px;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    text-shadow: 1px -1px 1px black;
+    font-size: 22px;
+}
